@@ -1,0 +1,15 @@
+*.o
+*.out
+*.bmp
+*.mid
+*.wav
+*.dat
+*.bin
+blockworld
+hw0305
+raytracer
+bmp-focus
+sdl-jumper
+mahjong-checker
+dhcp-parser
+memtrack
